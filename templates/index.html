@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐄 Akıllı Yem</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-cow"></i>
+                
+            </div>
+            <div class="nav-links">
+                <a href="/" class="active">Ana Sayfa</a>
+                <a href="/optimization">Optimizasyon</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="main-header">
+            <h1>🐄 Akıllı Yem Sistemi</h1>
+        </header>
+
+        <div class="info-box">
+            <h2>Hoş Geldiniz!</h2>
+            <p>Bu uygulama, doğrusal programlama kullanarak sığır yemi rasyonlarını optimize eder. 
+            Tüm beslenme gereksinimlerini karşılarken toplam yem maliyetini minimize eder.</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+                <h3>Optimizasyon Hedefi</h3>
+                <p>Tüm sürü için <strong>günlük toplam yem maliyetini minimize</strong> eder</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-sliders-h"></i>
+                </div>
+                <h3>Karar Değişkenleri</h3>
+                <p>Her inek tipi için günlük yem türü miktarları (kg/gün)</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Kısıtlamalar</h3>
+                <ul>
+                    <li>Toplam yem miktarı (kg/gün)</li>
+                    <li>Minimum protein gereksinimi</li>
+                    <li>Minimum enerji gereksinimi</li>
+                    <li>Minimum kalsiyum gereksinimi</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Sonuçlar</h3>
+                <p>Detaylı tablolar, grafikler ve Excel/CSV export</p>
+            </div>
+        </div>
+
+        <div class="data-format-section">
+            <h2>📊 Veri Formatı</h2>
+            
+            <div class="format-cards">
+                <div class="format-card">
+                    <h3>Yem Türleri Sayfası</h3>
+                    <table class="format-table">
+                        <thead>
+                            <tr>
+                                <th>Kolon</th>
+                                <th>Açıklama</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Feed</td><td>Yem adı (metin)</td></tr>
+                            <tr><td>Cost</td><td>Kg başına maliyet </td></tr>
+                            <tr><td>Protein</td><td>Protein içeriği </td></tr>
+                            <tr><td>Energy</td><td>Enerji içeriği </td></tr>
+                            <tr><td>Calcium</td><td>Kalsiyum içeriği </td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="format-card">
+                    <h3>İnek Türleri Sayfası</h3>
+                    <table class="format-table">
+                        <thead>
+                            <tr>
+                                <th>Kolon</th>
+                                <th>Açıklama</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Type</td><td>İnek tipi adı (metin)</td></tr>
+                            <tr><td>ProteinNeed</td><td>Minimum protein gereksinimi</td></tr>
+                            <tr><td>EnergyNeed</td><td>Minimum enerji gereksinimi</td></tr>
+                            <tr><td>CalciumNeed</td><td>Minimum kalsiyum gereksinimi</td></tr>
+                            <tr><td>TotalFeedKG</td><td>Toplam yem miktarı (kg/gün/hayvan)</td></tr>
+                            <tr><td>Count</td><td>Bu tipteki hayvan sayısı (tam sayı)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+       
+
+      
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Sığır Yemi Optimizasyonu - Doğrusal Programlama ile Maliyet Optimizasyonu</p>
+        </div>
+    </footer>
+</body>
+</html>
+
